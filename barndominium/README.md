@@ -4,10 +4,12 @@
 This directory contains all planning and documentation for barndominium ("barndo") construction - a cost-effective alternative to traditional home building using metal building structures with residential interior finishes.
 
 ## Status
-- **Current Status:** Planning & Budget Reality Assessment
+- **Current Status:** ✅ Planning Complete - Ready for VA Loan & Land Search
 - **Priority:** High
 - **Builder:** Mark
 - **Last Updated:** 2025-10-26
+- **Budget:** $400,000 (confirmed)
+- **Timeline:** Break ground in 6 months (April 2026)
 
 ## What's a Barndominium?
 
@@ -21,9 +23,11 @@ A barndominium combines the exterior of a metal barn/shop building with resident
 ## Mark's Project Documents
 
 ### Primary Planning Documents
-- **[Mark's Master Plan](marks-plan.md)** - Complete barndominium plan with budget reality check
-- **Budget Analysis** - (To be created after budget numbers are finalized)
-- **Floor Plans** - (To be created during design phase)
+- **[Mark's Completed Plan](marks-plan-filled.md)** - ✅ Complete plan with all real numbers filled in
+- **[Detailed Budget](marks-budget-final.md)** - ✅ Line-item budget breakdown ($400k total)
+- **[Floor Plans](marks-floor-plan.md)** - ✅ Detailed layouts with dimensions (60x50 building)
+- **[VA Loan Research](va-loan-checklist.md)** - ✅ Complete VA construction loan checklist
+- **[Phoenix Considerations](phoenix-considerations.md)** - ✅ Climate-specific design & costs
 - **Contractor Quotes** - (To be added as received)
 
 ## Templates Available
@@ -32,21 +36,29 @@ Located in `templates/barndominium/`:
 - **[Barndominium Plan Template](../templates/barndominium/barndominium-plan.md)** - Complete planning framework
 - **[Budget Reality Check](../templates/barndominium/budget-reality-check.md)** - Honest budget assessment tool
 
-## Key Decisions Needed
+## Key Decisions Made ✅
 
-### Immediate Decisions
-- [ ] Confirm actual available budget
-- [ ] Determine if land is already owned
-- [ ] Verify barndominiums are allowed in target location
-- [ ] Choose: One-phase build or phased approach
-- [ ] Select target square footage based on budget reality
+### Budget & Approach
+- [x] **Total budget:** $400,000 confirmed
+- [x] **Land:** Will purchase for $120k (30% of budget)
+- [x] **Phased approach:** Yes - build foundation for 2nd floor now, add structure later
+- [x] **DIY contribution:** $25k savings (painting, flooring, landscaping)
 
-### Phase 1 Decisions
-- [ ] Building dimensions (recommended: 40x60 = 2,400 sq ft)
-- [ ] How much to finish immediately vs. leave for later
-- [ ] Floor plan layout for finished portion
-- [ ] Finish level: basic, mid-range, or high-end
-- [ ] One signature "wow" feature to prioritize
+### Phase 1A Build (Now)
+- [x] **Building dimensions:** 60x50 = 3,000 sq ft single-story shell
+- [x] **Finish immediately:** 1,300 sq ft living + 1,500 sq ft garage
+- [x] **Living space priority:** Nice finishes (7/10 priority)
+- [x] **Garage priority:** Basic/functional (3/10 priority)
+- [x] **Ceiling heights:** 14-16 ft garage (lift-ready), vaulted great room
+- [x] **Wow feature:** Vaulted ceiling in 600 sq ft open great room
+
+### Still To Decide
+- [ ] Exact land parcel (within target areas)
+- [ ] Final lender selection (VA construction loan)
+- [ ] Specific builder/contractor
+- [ ] Kitchen layout details (L-shape vs galley)
+- [ ] Exterior color (white/light tan for Phoenix heat)
+- [ ] Window brand/specs (must have Low-E for Phoenix)
 
 ### Design Decisions
 - [ ] Number of bedrooms needed
