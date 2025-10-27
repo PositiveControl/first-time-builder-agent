@@ -3,11 +3,14 @@
 This repository contains all documentation, research, and planning materials for the home building project.
 
 ## Project Status
-- **Current Phase:** Land Acquisition
+- **Current Phase:** Barndominium Planning (Mark's Project)
 - **Started:** 2025-10-26
 - **Target Completion:** TBD
 
 ## Document Index
+
+### Active Projects
+- [Barndominium Planning](barndominium/README.md) - Mark's barndominium project (phased construction approach)
 
 ### Core Topics
 - [Land Research & Acquisition](land/README.md)
@@ -21,10 +24,16 @@ This repository contains all documentation, research, and planning materials for
 - [General Resources](resources/README.md) - Links, contacts, and reference materials
 
 ### Templates
+
+#### General Templates
 - [Adding a New Topic](templates/new-topic.md) - Template for creating new topic areas
 - [Vendor Evaluation](templates/vendor-evaluation.md) - Template for evaluating contractors and vendors
 - [Meeting Notes](templates/meeting-notes.md) - Template for documenting meetings
 - [Decision Log Entry](templates/decision-log.md) - Template for recording important decisions
+
+#### Specialized Templates
+- [Barndominium Planning](templates/barndominium/barndominium-plan.md) - Complete barndominium planning framework
+- [Budget Reality Check](templates/barndominium/budget-reality-check.md) - Honest budget assessment for builders with champagne tastes and beer budgets
 
 ## How to Use This Repository
 
@@ -60,6 +69,9 @@ This repository contains all documentation, research, and planning materials for
 home-builder/
 ├── README.md                 # This file - project overview and index
 ├── templates/                # Templates for common document types
+│   ├── barndominium/         # Barndominium-specific templates
+│   └── ...                   # General templates
+├── barndominium/             # Mark's barndominium project (active)
 ├── land/                     # Land research and acquisition
 ├── budget/                   # Financial planning and tracking
 ├── design/                   # Architectural plans and design decisions
